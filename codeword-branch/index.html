@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>What&#x27;s the codeword? | Club Excel staff training</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="../assets/ce-activity.css?v=1">
+</head><body>
+<div class="wrap">
+<header class="ce"><img src="../assets/ce-logo.png" alt="Club Excel"><div class="t"><p class="k">Interactive activity · Club Excel staff training</p><h1>What&#x27;s the codeword?</h1></div></header>
+<main id="app" aria-live="off"><noscript><div class="card"><p>This activity needs JavaScript. Carry on with the lesson and its knowledge check instead.</p></div></noscript></main>
+<div id="live" class="sr" aria-live="polite"></div>
+</div>
+<script type="application/json" id="activity-data">{"type": "branch", "title": "What's the codeword?", "intro": "You're on registers at sign out. Choose what you would do.", "start": "n1", "nodes": {"n1": {"scene": "A grandparent arrives to collect. The pick-up register shows a codeword for this child.", "ask": "What do you do?", "short": "Asked for the codeword", "choices": [{"text": "Ask them for the codeword.", "ok": true, "next": "n2", "fb": "Yes. You must ask for the codeword when one is written down."}, {"text": "They look friendly, so hand the child over.", "ok": false, "fb": "You must ask for the codeword."}]}, "n2": {"scene": "They can't remember it. There's no clue in brackets on the register.", "ask": "What now?", "short": "Called the Camp Manager over", "choices": [{"text": "Call your Camp Manager over to help with the situation.", "ok": true, "next": "n3", "fb": "Correct."}, {"text": "Let them guess until they get close.", "ok": false, "fb": "If there's no clue, call your Camp Manager over."}, {"text": "Tell them the codeword so they can say it back.", "ok": false, "fb": "Never give the codeword away. Call your Camp Manager over."}]}, "n3": {"tag": "What if...", "scene": "Next, a parent arrives for a child with no codeword written on the register.", "ask": "Do you ask for one?", "short": "Didn't ask when there was no codeword", "choices": [{"text": "No. If there's no codeword written down, don't ask.", "ok": true, "next": "end", "fb": "Right. Not every parent has a codeword."}, {"text": "Yes, every parent has a codeword.", "ok": false, "fb": "Not every parent has one. If none is written down, don't ask."}]}, "end": {"end": true}}, "outro": "Codeword written down? Ask for it. Unsure with no clue? Camp Manager. No codeword listed? Don't ask."}</script>
+<script src="../assets/ce-activity.js?v=1"></script>
+</body></html>
